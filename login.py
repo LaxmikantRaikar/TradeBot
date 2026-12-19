@@ -8,6 +8,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # ---------- Read cred.inf ----------
 def load_credentials(path):
     creds = {}
+    
     with open(path, "r") as f:
         for line in f:
             line = line.strip()
@@ -15,6 +16,7 @@ def load_credentials(path):
                 key, value = line.split("=", 1)
                 creds[key.strip()] = value.strip()
     return creds
+
 
 cred_path = os.path.join(BASE_DIR, "cred.inf")
 creds = load_credentials(cred_path)

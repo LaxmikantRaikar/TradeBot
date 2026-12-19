@@ -29,7 +29,7 @@ import sys
 
 #========================================
 #Logger
-FILE = "HistoricalData_minute.csv"
+FILE = "HistoricalData_minute_120Days_2.csv"
 
 
 def load_creds():
@@ -73,10 +73,10 @@ def get_token(kite):
 
 
 
-to_date = datetime.now()
-#to_date = datetime(2026, 6, 7, 15, 0)  # For testing purposes
-from_date = to_date - timedelta(days=30)
-#from_date = datetime(2026, 6, 6, 9, 15)  # For testing purposes
+#to_date = datetime.now()
+to_date = datetime(2026, 10, 4, 15, 0)  # For testing purposes
+from_date = to_date - timedelta(days=60)
+#from_date = datetime(2026, 8, 1, 9, 15)  # For testing purposes
 
 
 
