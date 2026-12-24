@@ -767,10 +767,10 @@ def evaluate_short_signal():
 		if risk <= 0:
 			return
 
-		if risk < 1:
+		'''if risk < 1:
 			# enforce a minimum risk of 1 point
 			stop_price = stop_price + (1 - risk)
-			risk = stop_price - entry_price
+			risk = stop_price - entry_price'''
 
 		trade_qty = int(MAX_LOSS_PER_TRADE / risk)
 

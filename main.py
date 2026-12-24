@@ -764,10 +764,10 @@ def evaluate_signal():
 		if risk <= 0:
 			return
 
-		if risk < 1:
+		'''if risk < 1:
 			# enforce a minimum risk of 1 point
 			stop_price = stop_price - (1 - risk)
-			risk = entry_price - stop_price
+			risk = entry_price - stop_price '''
 
 		trade_qty = int(MAX_LOSS_PER_TRADE / risk)
 
